@@ -4,7 +4,7 @@
 
 <br>
 
-**🌸 Natalia Batista · yanwenli · 言文丽**
+**🌸 Natália Batista · 言文丽**
 
 ♡ learning, creating and sharing ♡
 
